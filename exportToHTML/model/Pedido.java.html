@@ -1,0 +1,44 @@
+<html>
+<head>
+<title>Pedido.java</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #cf8e6d;}
+.s1 { color: #bcbec4;}
+.s2 { color: #bcbec4;}
+.s3 { color: #6aab73;}
+</style>
+</head>
+<body bgcolor="#1e1f22">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+Pedido.java</font>
+</center></td></tr></table>
+<pre><span class="s0">package </span><span class="s1">model</span><span class="s2">;</span>
+
+<span class="s0">public abstract class </span><span class="s1">Pedido </span><span class="s2">{</span>
+
+    <span class="s0">protected int </span><span class="s1">idPedido</span><span class="s2">;</span>
+    <span class="s0">protected </span><span class="s1">String direccionEntrega</span><span class="s2">;</span>
+    <span class="s0">protected int </span><span class="s1">distanciaKm</span><span class="s2">;</span>
+
+    <span class="s0">public </span><span class="s1">Pedido</span><span class="s2">(</span><span class="s0">int </span><span class="s1">idPedido</span><span class="s2">, </span><span class="s1">String direccionEntrega</span><span class="s2">, </span><span class="s0">int </span><span class="s1">distanciaKm</span><span class="s2">) {</span>
+        <span class="s0">this</span><span class="s2">.</span><span class="s1">idPedido </span><span class="s2">= </span><span class="s1">idPedido</span><span class="s2">;</span>
+        <span class="s0">this</span><span class="s2">.</span><span class="s1">direccionEntrega </span><span class="s2">= </span><span class="s1">direccionEntrega</span><span class="s2">;</span>
+        <span class="s0">this</span><span class="s2">.</span><span class="s1">distanciaKm </span><span class="s2">= </span><span class="s1">distanciaKm</span><span class="s2">;</span>
+    <span class="s2">}</span>
+
+    <span class="s0">public </span><span class="s1">String mostrarResumen</span><span class="s2">() {</span>
+        <span class="s0">return </span><span class="s3">&quot;=== Resumen de pedido ===</span><span class="s0">\n</span><span class="s3">ID de pedido: &quot; </span><span class="s2">+ </span><span class="s1">idPedido </span><span class="s2">+ </span><span class="s3">&quot;</span><span class="s0">\n</span><span class="s3">Direccion de entrega: &quot; </span><span class="s2">+  </span><span class="s1">direccionEntrega </span><span class="s2">+ </span><span class="s3">&quot;</span><span class="s0">\n</span><span class="s3">Distancia: &quot; </span><span class="s2">+ </span><span class="s1">distanciaKm </span><span class="s2">+ </span><span class="s3">&quot; km&quot;</span><span class="s2">;</span>
+    <span class="s2">}</span>
+
+    <span class="s0">protected abstract void </span><span class="s1">calcularTiempoEntrega</span><span class="s2">();</span>
+
+    <span class="s0">public void </span><span class="s1">ejecutarCalculoTiempo</span><span class="s2">(){</span>
+        <span class="s1">calcularTiempoEntrega</span><span class="s2">();</span>
+    <span class="s2">}</span>
+<span class="s2">}</span>
+</pre>
+</body>
+</html>
